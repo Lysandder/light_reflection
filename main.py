@@ -29,6 +29,7 @@ def get_mirror_coordinates(point1, point2):
 
   D_bottom = distance_y2_1 + distance_y2_2
   y_bottom = mirror_y2
+  # y_bottom = 0
 
   # if (distance_y1_1 + distance_y1_2) < (distance_y2_1 + distance_y2_2):
 
